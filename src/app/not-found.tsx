@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <section className="section"><div className="container center"><div className="eyebrow">404 · Page not found</div><h1 style={{fontSize:"4rem"}}>This page is not here.</h1><p className="muted">The page may have moved or the address may be incorrect.</p><Link className="button-primary" href="/">Return home</Link></div></section>}
